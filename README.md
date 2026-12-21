@@ -36,6 +36,7 @@ Features
 ## Dependencies
 
 - [Aegis Link](https://github.com/bearddaniel80-netizen/aegis-link.git)
+- [Angular Component Library](https://github.com/bearddaniel80-netizen/typescript-angular-lib.git)
 - [AQL Public](https://github.com/bearddaniel80-netizen/aql-public.git)
 
 ---
