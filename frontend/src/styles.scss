@@ -1,0 +1,12 @@
+@use '@angular/material' as mat;
+
+html {
+  color-scheme: light;
+  @include mat.theme((color: mat.$azure-palette, typography: system-ui, density: 0));
+}
+body { margin: 0; background: var(--mat-sys-surface); color: var(--mat-sys-on-surface); font-family: system-ui, sans-serif; }
+.page { max-width: 1100px; margin: 0 auto; padding: 16px; }
+.stack { display: flex; flex-direction: column; gap: 16px; }
+.row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.msg { padding: 12px 16px; border-radius: 4px; background: var(--mat-sys-secondary-container); }
+.msg.error { background: var(--mat-sys-error-container); color: var(--mat-sys-on-error-container); }
